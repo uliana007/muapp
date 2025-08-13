@@ -1,0 +1,119 @@
+/* Контейнер приложения */
+.app-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #001f3d; /* Остается основной фон */
+  }
+
+  /* Контейнер фонового изображения */
+.overlay-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1; /* Перед фоном, но ниже контента */
+  }
+
+  
+  /* Логотип
+  .logo {
+    display: block;
+    margin: 0 auto;
+    width: 150px;
+    height: 150px;
+    animation: fadeIn 1s ease-out;
+  } */
+
+  /* Общие стили для логотипа */
+.logo {
+    width: 320px; /* для десктопа */
+    height: 75px;
+    display: block;
+    margin: 10px auto; /* Центрируем логотип */
+    margin-top: -50px; /* Сдвигаем логотип наверх на 50px */
+  }
+
+  
+ /* Заголовок на главной странице */
+/* h1 {
+    font-size: 4rem;
+    color: #00d1ff; 
+    text-align: center;
+    letter-spacing: 5px;
+    margin-top: 50px;
+    text-shadow: 0px 0px 10px #00d1ff, 0px 0px 20px #0077ff, 0px 0px 30px #00d1ff;
+    animation: neon-glow 1.5s infinite alternate ease-in-out;
+    z-index: 10000;
+  } */
+  
+  h1 {
+    font-size: 4rem;
+    color: #ffffff; /* Белый */
+    text-align: center;
+    letter-spacing: 5px;
+    margin-top: 50px;
+    text-shadow: 
+        0px 0px 10px rgba(0, 209, 255, 0.8), 
+        0px 0px 20px rgba(0, 119, 255, 0.6),
+        -2px -2px 0 #00d1ff,  
+        2px -2px 0 #00d1ff,
+        -2px 2px 0 #00d1ff,
+        2px 2px 0 #00d1ff; /* Градиентная обводка */
+    background: transparent;
+    padding: 0px;
+    border: none;
+    z-index: 10000;
+}
+@keyframes magic-sparkle {
+    0% { filter: drop-shadow(0 0 5px #fdf1f0); }
+    100% { filter: drop-shadow(0 0 20px #a4e3ed); }
+}
+
+@keyframes pixel-blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.7; }
+    100% { opacity: 1; }
+}
+
+
+  /* Общие медиазапросы для мобильных устройств */
+@media (max-width: 768px) {
+      /* Уменьшаем размеры логотипа */
+  /* .logo {
+    width: 120px;
+    height: 120px;
+  } */
+  .logo {
+    width: 200px;  /* для мобильных устройств */
+    height: 60px;
+    margin-top: -20px; /* Меньший сдвиг для мобильной версии */
+  }
+
+    /* Изменяем размер шрифта заголовка для мобильных устройств */
+    h1 {
+        font-size: 2.5rem;
+        margin-top: 30px;
+      }
+
+}
+
+
+@media (max-width: 480px) {
+    /* Уменьшаем шрифт и размеры элементов еще больше для мобильных телефонов */
+
+   
+      h1 {
+        font-size: 1.8rem;
+        margin-top: 20px;
+      }
+    
+
+    }
+
+
